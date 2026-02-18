@@ -1,0 +1,10 @@
+use WhereKey;
+-- update WhereKey set salary = 522225 where id=106;
+-- update WhereKey set PhonNO = 73850941 where ID = 102;
+-- update WhereKey set salary = 70000 where ID = 105;
+-- update WhereKey set Name = 'moiza' where ID = 104;
+-- update WhereKey set salary=salary+10000 where salary<12200;
+-- alter table WhereKey modify salary int not null;
+set SQL_SAFE_UPDATES = 0;
+update WhereKey set salary=salary+10000 where salary<12200;
+select * from WhereKey;
